@@ -1,0 +1,92 @@
+/* =============================================
+   responsive.css — адаптивность
+   ============================================= */
+
+/* ── Планшеты ≤ 1024px ── */
+@media (max-width: 1024px) {
+  .cards-grid--4 { grid-template-columns: repeat(2, 1fr); }
+  .continent-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+
+/* ── Планшеты ≤ 768px ── */
+@media (max-width: 768px) {
+  :root {
+    --gap-xl: 3.5rem;
+    --gap-lg: 2.2rem;
+  }
+
+  /* Навигация */
+  .burger { display: flex; }
+
+  .main-nav {
+    display: none;
+    position: fixed;
+    inset: 68px 0 0;
+    background: var(--bg);
+    padding: var(--gap-lg) var(--gap-md);
+    flex-direction: column;
+    z-index: 199;
+    overflow-y: auto;
+  }
+  .main-nav.open { display: flex; }
+  .main-nav ul { flex-direction: column; gap: 0; }
+  .nav-link {
+    display: block;
+    padding: var(--gap-sm) 0;
+    font-size: 1.2rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-link::after { display: none; }
+
+  /* Сетки карточек */
+  .cards-grid--3 { grid-template-columns: repeat(2, 1fr); }
+  .cards-grid--2 { grid-template-columns: 1fr; }
+
+  /* Featured карточка */
+  .card-featured {
+    grid-template-columns: 1fr;
+    grid-template-rows: 260px auto;
+  }
+  .card-featured .card-body { padding: var(--gap-md); }
+
+  /* Континенты */
+  .continent-grid { grid-template-columns: repeat(2, 1fr); }
+  .continent-grid .continent-tile:last-child { display: none; }
+
+  /* Статистика */
+  .stats-row { grid-template-columns: 1fr 1fr; }
+  .stats-row .stat-item:last-child {
+    grid-column: 1 / -1;
+    border-right: none;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+
+  /* Галерея */
+  .place-gallery {
+    grid-template-columns: 1fr;
+    grid-template-rows: 280px 180px 180px;
+  }
+  .gallery-main { grid-row: 1; }
+
+  /* Footer */
+  .footer-grid { grid-template-columns: 1fr; gap: var(--gap-md); }
+}
+
+/* ── Смартфоны ≤ 480px ── */
+@media (max-width: 480px) {
+  .cards-grid--3,
+  .cards-grid--4 { grid-template-columns: 1fr; }
+
+  .continent-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .filter-bar { gap: 0.4rem; }
+  .filter-btn { font-size: 0.82rem; padding: 0.42rem 1rem; }
+
+  .btn { padding: 0.65rem 1.4rem; font-size: 0.9rem; }
+
+  .page-hero { padding: var(--gap-lg) 0; }
+
+  .footer-bottom { flex-direction: column; text-align: center; }
+}

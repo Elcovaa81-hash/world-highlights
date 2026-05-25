@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Highlights — Лучшие места мира</title>
+  <meta name="description" content="Откройте лучшие достопримечательности мира: природу, архитектуру и культуру со всех континентов.">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">🌍</span>
+      World Highlights
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="index.html"    class="nav-link active">Главная</a></li>
+        <li><a href="countries.html" class="nav-link">Страны</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section class="hero-main">
+  <div class="hero-main-bg">
+    <!--
+      Поместите файл img/hero/hero-bg.jpg
+      (горизонтальное фото природы/города ~1920×1080)
+    -->
+    <div class="hero-main-overlay"></div>
+  </div>
+  <div class="hero-main-content container">
+    <span class="hero-eyebrow">Путеводитель по планете</span>
+    <h1 class="hero-title">Откройте лучшие<br>места мира</h1>
+    <p class="hero-sub">
+      Вдохновляющие маршруты, уникальные уголки природы и культуры —
+      для тех, кто хочет видеть мир своими глазами.
+    </p>
+    <div class="hero-actions">
+      <a href="countries.html" class="btn btn-primary">Выбрать страну</a>
+      <a href="#featured"      class="btn btn-ghost">Смотреть подборку</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>↓</span>
+  </div>
+</section>
+
+<!-- ══════════════ STATS ══════════════ -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="stats-row reveal">
+      <div class="stat-item">
+        <span class="stat-number">15</span>
+        <span class="stat-label">стран на сайте</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">60+</span>
+        <span class="stat-label">уникальных мест</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">5</span>
+        <span class="stat-label">континентов</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ FEATURED ══════════════ -->
+<section class="section" id="featured">
+  <div class="container">
+    <span class="section-label reveal">Выбор редакции</span>
+    <h2 class="section-title reveal">Три страны, которые<br>захватят с первого взгляда</h2>
+
+    <!-- Большая карточка -->
+    <div class="card card-featured reveal" style="margin-bottom:var(--gap-md)">
+      <div class="card-media">
+        <!-- img/countries/japan-featured.jpg — пейзаж Японии -->
+        <img src="img/countries/japan-featured.jpg"
+             alt="Токио ночью — огни города и гора Фудзи на горизонте"
+             onerror="this.src='https://placehold.co/900x500/1A2E44/E8B86D?text=Япония'">
+      </div>
+      <div class="card-body">
+        <span class="card-country-name">🗾 Азия</span>
+        <h3 class="card-title" style="font-size:2rem">Япония</h3>
+        <p class="card-text" style="-webkit-line-clamp:4">
+          Страна контрастов, где ультрасовременные небоскрёбы соседствуют с
+          тысячелетними храмами, а цветение сакуры превращает каждый город в
+          живую картину. От шумного Токио до задумчивого Киото — Япония
+          удивляет на каждом шагу.
+        </p>
+        <a href="country.html?id=japan" class="btn btn-primary" style="margin-top:auto">
+          Исследовать Японию
+        </a>
+      </div>
+    </div>
+
+    <!-- Две карточки -->
+    <div class="cards-grid cards-grid--2">
+      <div class="card reveal">
+        <div class="card-media">
+          <!-- img/countries/iceland.jpg -->
+          <img src="img/countries/iceland.jpg"
+               alt="Полярное сияние над Исландией"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/E8B86D?text=Исландия'">
+          <span class="card-badge">Европа</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Исландия</h3>
+          <p class="card-text">
+            Гейзеры, полярное сияние, чёрные пляжи и водопады — Исландия
+            предлагает пейзажи, которые сложно найти где-либо ещё на Земле.
+          </p>
+          <a href="country.html?id=iceland" class="card-link">Подробнее</a>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-media">
+          <!-- img/countries/peru.jpg -->
+          <img src="img/countries/peru.jpg"
+               alt="Мачу-Пикку в Перу"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/E8B86D?text=Перу'">
+          <span class="card-badge">Южная Америка</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Перу</h3>
+          <p class="card-text">
+            Руины инков на вершинах Анд, загадочные линии Наски и амазонские
+            джунгли делают Перу одним из самых увлекательных направлений планеты.
+          </p>
+          <a href="country.html?id=peru" class="card-link">Подробнее</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ КОНТИНЕНТЫ ══════════════ -->
+<section class="section" style="background:var(--navy);border-radius:0">
+  <div class="container">
+    <span class="section-label" style="color:var(--accent)">Куда отправиться</span>
+    <h2 class="section-title" style="color:var(--white);margin-bottom:var(--gap-lg)">
+      Выберите континент
+    </h2>
+    <div class="continent-grid">
+      <a href="countries.html?continent=europe" class="continent-tile reveal">
+        <div class="continent-tile-bg" style="background-image:url('img/hero/europe.jpg'), linear-gradient(135deg,#1A2E44,#2B4A6B)"></div>
+        <div class="continent-tile-overlay"></div>
+        <div class="continent-tile-label">
+          <strong>Европа</strong>
+          <span>5 стран</span>
+        </div>
+      </a>
+      <a href="countries.html?continent=asia" class="continent-tile reveal">
+        <div class="continent-tile-bg" style="background-image:url('img/hero/asia.jpg'), linear-gradient(135deg,#2E1A44,#6B2B4A)"></div>
+        <div class="continent-tile-overlay"></div>
+        <div class="continent-tile-label">
+          <strong>Азия</strong>
+          <span>4 страны</span>
+        </div>
+      </a>
+      <a href="countries.html?continent=americas" class="continent-tile reveal">
+        <div class="continent-tile-bg" style="background-image:url('img/hero/americas.jpg'), linear-gradient(135deg,#1A442E,#2B6B4A)"></div>
+        <div class="continent-tile-overlay"></div>
+        <div class="continent-tile-label">
+          <strong>Америка</strong>
+          <span>3 страны</span>
+        </div>
+      </a>
+      <a href="countries.html?continent=africa" class="continent-tile reveal">
+        <div class="continent-tile-bg" style="background-image:url('img/hero/africa.jpg'), linear-gradient(135deg,#44371A,#6B5B2B)"></div>
+        <div class="continent-tile-overlay"></div>
+        <div class="continent-tile-label">
+          <strong>Африка</strong>
+          <span>2 страны</span>
+        </div>
+      </a>
+      <a href="countries.html?continent=oceania" class="continent-tile reveal">
+        <div class="continent-tile-bg" style="background-image:url('img/hero/oceania.jpg'), linear-gradient(135deg,#1A3A44,#2B5C6B)"></div>
+        <div class="continent-tile-overlay"></div>
+        <div class="continent-tile-label">
+          <strong>Океания</strong>
+          <span>1 страна</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CTA ══════════════ -->
+<section class="section">
+  <div class="container" style="text-align:center">
+    <span class="section-label reveal">Начните путешествие</span>
+    <h2 class="section-title reveal" style="margin:0 auto var(--gap-sm)">
+      Все страны — в одном месте
+    </h2>
+    <p class="section-sub reveal" style="margin:0 auto var(--gap-lg)">
+      Исследуйте полный каталог стран и выбирайте своё следующее направление.
+    </p>
+    <a href="countries.html" class="btn btn-primary reveal">Смотреть все страны</a>
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">🌍</span>World Highlights
+        </a>
+        <p>Вдохновляющий путеводитель по лучшим местам планеты. Исследуйте мир вместе с нами.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="countries.html">Все страны</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Континенты</h4>
+        <ul>
+          <li><a href="countries.html?continent=europe">Европа</a></li>
+          <li><a href="countries.html?continent=asia">Азия</a></li>
+          <li><a href="countries.html?continent=americas">Америка</a></li>
+          <li><a href="countries.html?continent=africa">Африка</a></li>
+          <li><a href="countries.html?continent=oceania">Океания</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 World Highlights.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════ HERO STYLES (inline, только для этой страницы) ══════════════ -->
+<style>
+.hero-main {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hero-main-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    url('img/hero/hero-bg.jpg') center/cover no-repeat,
+    linear-gradient(135deg, var(--navy) 0%, #2B4A6B 100%);
+}
+.hero-main-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(15,25,35,0.78) 0%,
+    rgba(200,90,42,0.35) 100%
+  );
+}
+.hero-main-content {
+  position: relative;
+  z-index: 2;
+  color: var(--white);
+  padding-top: var(--gap-xl);
+  padding-bottom: var(--gap-xl);
+}
+.hero-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: var(--gap-sm);
+}
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: var(--gap-md);
+  max-width: 740px;
+}
+.hero-sub {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.8);
+  max-width: 520px;
+  margin-bottom: var(--gap-lg);
+  line-height: 1.7;
+}
+.hero-actions { display: flex; gap: var(--gap-sm); flex-wrap: wrap; }
+.hero-scroll {
+  position: absolute;
+  bottom: var(--gap-md);
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255,255,255,0.5);
+  font-size: 1.4rem;
+  animation: bounce 1.8s infinite;
+  z-index: 2;
+}
+@keyframes bounce {
+  0%,100% { transform: translateX(-50%) translateY(0); }
+  50%      { transform: translateX(-50%) translateY(8px); }
+}
+</style>
+
+<script src="js/main.js"></script>
+</body>
+</html>

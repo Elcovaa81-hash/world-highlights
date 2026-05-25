@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Все страны — World Highlights</title>
+  <meta name="description" content="Каталог стран: выбирайте направление по континентам и исследуйте лучшие места.">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">🌍</span>World Highlights
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="index.html"     class="nav-link">Главная</a></li>
+        <li><a href="countries.html" class="nav-link active">Страны</a></li>
+        <li><a href="about.html"     class="nav-link">О проекте</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <span class="section-label">Каталог</span>
+    <h1 class="section-title">Все страны</h1>
+    <p>Выбирайте направление — от заснеженных фьордов до тропических джунглей.</p>
+  </div>
+</section>
+
+<!-- COUNTRIES -->
+<section class="section">
+  <div class="container">
+
+    <!-- Фильтры -->
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">🌐 Все</button>
+      <button class="filter-btn" data-filter="europe">🌍 Европа</button>
+      <button class="filter-btn" data-filter="asia">🌏 Азия</button>
+      <button class="filter-btn" data-filter="americas">🌎 Америка</button>
+      <button class="filter-btn" data-filter="africa">🌍 Африка</button>
+      <button class="filter-btn" data-filter="oceania">🏝 Океания</button>
+    </div>
+
+    <!-- Счётчик -->
+    <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:var(--gap-md)">
+      Показано стран: <strong id="countLabel">15</strong>
+    </p>
+
+    <!-- Сетка стран -->
+    <div class="cards-grid cards-grid--3" id="countriesGrid">
+
+      <!-- ── ЕВРОПА ── -->
+      <div class="card reveal" data-continent="europe">
+        <div class="card-media">
+          <img src="img/countries/france.jpg"
+               alt="Эйфелева башня в Париже"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Франция'">
+          <span class="card-badge">Европа</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Франция</h3>
+          <p class="card-text">Родина высокой кухни, искусства и романтики. Париж, замки Луары, лавандовые поля Прованса.</p>
+          <a href="country.html?id=france" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <div class="card reveal" data-continent="europe">
+        <div class="card-media">
+          <img src="img/countries/iceland.jpg"
+               alt="Голубая лагуна в Исландии"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Исландия'">
+          <span class="card-badge">Европа</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Исландия</h3>
+          <p class="card-text">Земля льда и огня: гейзеры, вулканы, полярное сияние и незабываемые фьорды.</p>
+          <a href="country.html?id=iceland" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <div class="card reveal" data-continent="europe">
+        <div class="card-media">
+          <img src="img/countries/italy.jpg"
+               alt="Колизей в Риме"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Италия'">
+          <span class="card-badge">Европа</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Италия</h3>
+          <p class="card-text">Вечный Рим, Венеция на воде, тосканские холмы и пицца Неаполя — страна-музей под открытым небом.</p>
+          <a href="country.html?id=italy" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <div class="card reveal" data-continent="europe">
+        <div class="card-media">
+          <img src="img/countries/greece.jpg"
+               alt="Санторини, Греция"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Греция'">
+          <span class="card-badge">Европа</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Греция</h3>
+          <p class="card-text">Колыбель цивилизации: Акрополь, острова Санторини и Крит, лазурное Эгейское море.</p>
+          <a href="country.html?id=greece" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <div class="card reveal" data-continent="europe">
+        <div class="card-media">
+          <img src="img/countries/norway.jpg"
+               alt="Норвежские фьорды"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Норвегия'">
+          <span class="card-badge">Европа</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Норвегия</h3>
+          <p class="card-text">Скалистые фьорды, северное сияние и самобытная культура викингов. Природа в первозданном виде.</p>
+          <a href="country.html?id=norway" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <!-- ── АЗИЯ ── -->
+      <div class="card reveal" data-continent="asia">
+        <div class="card-media">
+          <img src="img/countries/japan.jpg"
+               alt="Киото, Япония"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Япония'">
+          <span class="card-badge">Азия</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Япония</h3>
+          <p class="card-text">Древние храмы, технологии будущего, чайные церемонии и гора Фудзи — страна без аналогов.</p>
+          <a href="country.html?id=japan" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <div class="card reveal" data-continent="asia">
+        <div class="card-media">
+          <img src="img/countries/india.jpg"
+               alt="Тадж-Махал в Индии"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Индия'">
+          <span class="card-badge">Азия</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Индия</h3>
+          <p class="card-text">Тадж-Махал, Гималаи, красочный Раджастан и духовный Варанаси — субконтинент контрастов.</p>
+          <a href="country.html?id=india" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <div class="card reveal" data-continent="asia">
+        <div class="card-media">
+          <img src="img/countries/thailand.jpg"
+               alt="Храмы Таиланда"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Таиланд'">
+          <span class="card-badge">Азия</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Таиланд</h3>
+          <p class="card-text">Золотые пагоды Бангкока, острова с бирюзовой водой и тропические джунгли севера страны.</p>
+          <a href="country.html?id=thailand" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <div class="card reveal" data-continent="asia">
+        <div class="card-media">
+          <img src="img/countries/china.jpg"
+               alt="Великая Китайская стена"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Китай'">
+          <span class="card-badge">Азия</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Китай</h3>
+          <p class="card-text">Великая стена, Запретный город, горы Хуаншань и мегаполисы, устремлённые в небо.</p>
+          <a href="country.html?id=china" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <!-- ── АМЕРИКА ── -->
+      <div class="card reveal" data-continent="americas">
+        <div class="card-media">
+          <img src="img/countries/peru.jpg"
+               alt="Мачу-Пикку в Перу"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Перу'">
+          <span class="card-badge">Южная Америка</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Перу</h3>
+          <p class="card-text">Мачу-Пикку, линии Наски, амазонские джунгли и озеро Титикака на крыше мира.</p>
+          <a href="country.html?id=peru" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <div class="card reveal" data-continent="americas">
+        <div class="card-media">
+          <img src="img/countries/canada.jpg"
+               alt="Банф, Канада"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Канада'">
+          <span class="card-badge">Северная Америка</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Канада</h3>
+          <p class="card-text">Скалистые горы, озёра бирюзового цвета, Ниагарский водопад и огромные дикие просторы.</p>
+          <a href="country.html?id=canada" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <div class="card reveal" data-continent="americas">
+        <div class="card-media">
+          <img src="img/countries/brazil.jpg"
+               alt="Рио-де-Жанейро, Бразилия"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Бразилия'">
+          <span class="card-badge">Южная Америка</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Бразилия</h3>
+          <p class="card-text">Карнавал в Рио, водопады Игуасу, амазонская сельва и пляжи Ипанемы.</p>
+          <a href="country.html?id=brazil" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <!-- ── АФРИКА ── -->
+      <div class="card reveal" data-continent="africa">
+        <div class="card-media">
+          <img src="img/countries/kenya.jpg"
+               alt="Масаи-Мара, Кения"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Кения'">
+          <span class="card-badge">Африка</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Кения</h3>
+          <p class="card-text">Сафари в Масаи-Мара, Килиманджаро на горизонте, побережье Индийского океана.</p>
+          <a href="country.html?id=kenya" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <div class="card reveal" data-continent="africa">
+        <div class="card-media">
+          <img src="img/countries/morocco.jpg"
+               alt="Марракеш, Марокко"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Марокко'">
+          <span class="card-badge">Африка</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Марокко</h3>
+          <p class="card-text">Сахара, медины Марракеша и Феса, синий город Шефшауэн и Атласские горы.</p>
+          <a href="country.html?id=morocco" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+      <!-- ── ОКЕАНИЯ ── -->
+      <div class="card reveal" data-continent="oceania">
+        <div class="card-media">
+          <img src="img/countries/australia.jpg"
+               alt="Сиднейский оперный театр"
+               onerror="this.src='https://placehold.co/600x400/1A2E44/fff?text=Австралия'">
+          <span class="card-badge">Океания</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Австралия</h3>
+          <p class="card-text">Большой Барьерный риф, Улуру, кенгуру и сиднейский Оперный театр на фоне залива.</p>
+          <a href="country.html?id=australia" class="card-link">Исследовать</a>
+        </div>
+      </div>
+
+    </div><!-- /grid -->
+
+    <!-- Empty state -->
+    <div class="empty-state" id="emptyState" style="display:none">
+      <div class="emoji">🗺️</div>
+      <p>По выбранному фильтру стран не найдено.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="logo-icon">🌍</span>World Highlights</a>
+        <p>Вдохновляющий путеводитель по лучшим местам планеты.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="countries.html">Все страны</a></li>
+          <li><a href="about.html">О проекте</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Континенты</h4>
+        <ul>
+          <li><a href="countries.html?continent=europe">Европа</a></li>
+          <li><a href="countries.html?continent=asia">Азия</a></li>
+          <li><a href="countries.html?continent=americas">Америка</a></li>
+          <li><a href="countries.html?continent=africa">Африка</a></li>
+          <li><a href="countries.html?continent=oceania">Океания</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 World Highlights. Учебный проект.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/filter.js"></script>
+</body>
+</html>

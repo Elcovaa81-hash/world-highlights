@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Страна — World Highlights</title>
+  <meta name="description" content="Лучшие достопримечательности страны.">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">🌍</span>World Highlights
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="index.html"     class="nav-link">Главная</a></li>
+        <li><a href="countries.html" class="nav-link active">Страны</a></li>
+        <li><a href="about.html"     class="nav-link">О проекте</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Контент подставляется через JavaScript -->
+<div id="pageContent"></div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="logo-icon">🌍</span>World Highlights</a>
+        <p>Вдохновляющий путеводитель по лучшим местам планеты.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="countries.html">Все страны</a></li>
+          <li><a href="about.html">О проекте</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Континенты</h4>
+        <ul>
+          <li><a href="countries.html?continent=europe">Европа</a></li>
+          <li><a href="countries.html?continent=asia">Азия</a></li>
+          <li><a href="countries.html?continent=americas">Америка</a></li>
+          <li><a href="countries.html?continent=africa">Африка</a></li>
+          <li><a href="countries.html?continent=oceania">Океания</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 World Highlights. Учебный проект.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/country.js"></script>
+</body>
+</html>

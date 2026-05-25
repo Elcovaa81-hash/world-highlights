@@ -1,0 +1,263 @@
+/* =============================================
+   pages.css — стили страниц country.html и place.html
+   ============================================= */
+
+/* ══════════════════════════════════════════
+   СТРАНИЦА СТРАНЫ (country.html)
+   ══════════════════════════════════════════ */
+
+/* Hero страны */
+.country-hero {
+  position: relative;
+  min-height: 55vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+.country-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+.country-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(15,25,35,0.92) 0%,
+    rgba(15,25,35,0.35) 60%,
+    transparent 100%
+  );
+}
+.country-hero-content {
+  position: relative;
+  z-index: 2;
+  padding-bottom: var(--gap-lg);
+  color: var(--white);
+}
+.country-hero-content .breadcrumb {
+  color: rgba(255,255,255,0.6);
+  margin-bottom: var(--gap-md);
+}
+.country-hero-content .breadcrumb a { color: var(--accent); }
+.country-hero-flag {
+  font-size: 3.5rem;
+  line-height: 1;
+  margin-bottom: var(--gap-sm);
+}
+.country-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+.country-hero-continent {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+}
+
+/* Мета-карточки страны */
+.country-meta-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--gap-sm);
+  margin-bottom: var(--gap-lg);
+}
+.country-meta-item {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-sm);
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: var(--gap-sm) var(--gap-md);
+  box-shadow: var(--shadow-sm);
+}
+.country-meta-icon { font-size: 1.8rem; flex-shrink: 0; }
+.country-meta-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 0.15rem;
+}
+.country-meta-value {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--navy);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Описание страны */
+.country-description {
+  max-width: 760px;
+}
+.country-description p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  line-height: 1.85;
+  margin-top: var(--gap-sm);
+}
+
+/* Адаптивность */
+@media (max-width: 900px) {
+  .country-meta-row { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .country-meta-row { grid-template-columns: 1fr; }
+  .country-hero { min-height: 45vh; }
+}
+
+
+/* ══════════════════════════════════════════
+   СТРАНИЦА МЕСТА (place.html)
+   ══════════════════════════════════════════ */
+
+/* Hero места */
+.place-hero {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+.place-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition: transform 8s ease;
+}
+.place-hero:hover .place-hero-bg { transform: scale(1.04); }
+.place-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(15,25,35,0.92) 0%,
+    rgba(15,25,35,0.2) 55%,
+    transparent 100%
+  );
+}
+.place-hero-content {
+  position: relative;
+  z-index: 2;
+  color: var(--white);
+  padding-bottom: var(--gap-lg);
+}
+.place-hero-content .breadcrumb {
+  color: rgba(255,255,255,0.55);
+  margin-bottom: var(--gap-md);
+}
+.place-hero-content .breadcrumb a { color: var(--accent); }
+.place-type-badge {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--navy);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.85rem;
+  border-radius: 20px;
+  margin-bottom: var(--gap-sm);
+}
+.place-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+.place-hero-country {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.7);
+}
+
+/* Двухколоночная раскладка */
+.place-layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: var(--gap-xl);
+  align-items: start;
+}
+
+/* Советы */
+.tips-block {
+  margin-top: var(--gap-lg);
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: var(--gap-lg);
+  box-shadow: var(--shadow-sm);
+}
+.tips-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--navy);
+  margin-bottom: var(--gap-md);
+}
+.tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-sm);
+}
+.tip-item {
+  display: flex;
+  gap: var(--gap-sm);
+  align-items: flex-start;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+.tip-icon { font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem; }
+
+/* Сайдбар с изображениями */
+.place-sidebar { position: sticky; top: 90px; }
+
+.place-sidebar-imgs {
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  margin-bottom: var(--gap-md);
+}
+.sidebar-img { overflow: hidden; }
+.sidebar-img img {
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease);
+  display: block;
+}
+.sidebar-img:hover img { transform: scale(1.05); }
+.sidebar-img--main img { height: 280px; }
+.sidebar-img:not(.sidebar-img--main) img { height: 180px; }
+
+/* Кнопка назад в сайдбаре */
+.sidebar-back {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: var(--gap-md);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+  .place-layout { grid-template-columns: 1fr; }
+  .place-sidebar { position: static; }
+  .place-sidebar-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap-sm); }
+  .sidebar-img--main { grid-column: 1 / -1; }
+  .sidebar-img--main img { height: 300px; }
+  .sidebar-img:not(.sidebar-img--main) img { height: 200px; }
+}
+@media (max-width: 480px) {
+  .place-sidebar-imgs { grid-template-columns: 1fr; }
+  .sidebar-img--main { grid-column: auto; }
+}
